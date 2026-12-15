@@ -641,7 +641,7 @@ msgstr ""
 msgid "max. "
 msgstr ""
 
-#: includes/lib/msf-shortcode.class.php:192
+#: includes/lib/msf-shortcode.class.php:228
 msgid "File exceeds the maximum allowed size"
 msgstr ""
 
